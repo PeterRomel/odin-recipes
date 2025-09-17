@@ -6,9 +6,44 @@
 body{
     font-family: Verdana, Arial, Tahoma, sans-serif;
     color: black;
+    width: 720px;
+    margin: 30px auto;
 }
 
 img{
     display: block;
     max-inline-size: 100%;
+}
+
+header{
+    background-color: lightgoldenrodyellow;
+    display: flex;
+    justify-content: space-between;
+}
+
+.head-nav{
+    width: 30%;
+    display: flex;
+}
+
+header img{
+    width: 50px;
+    height: 50px;
+}
+
+header a{
+    margin-top: auto;
+    text-decoration: none;
+    font-weight: bold;
+    color: blue;
+}
+
+header a:hover,
+header display a:focus-visible{
+    color: black;
+}
+
+footer{
+    text-align: center;
+    background-color: lightgoldenrodyellow;
 }
